@@ -1,0 +1,10 @@
+name: ci-cd
+on: push
+jobs:
+  tests:
+    runs-on: windows-latest
+    steps:
+      - name: Demo pipeline
+        run: 'Test the pipeline run'
+        
+  
