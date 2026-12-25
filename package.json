@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node secret-message.js",
     "test": "node --test"
-  },,
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
