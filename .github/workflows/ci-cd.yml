@@ -5,6 +5,6 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: Demo pipeline
-        run: 'Test the pipeline run'
+        run: 'Test the demo run'
         
   
