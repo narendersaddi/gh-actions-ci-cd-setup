@@ -5,6 +5,7 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: Demo pipeline
-        run: echo 'Test the demo run'
-        
+        run: echo "Test the demo run"
+      - name: Github users account
+        run: echo "Github User: ${{github.actor}"
   
