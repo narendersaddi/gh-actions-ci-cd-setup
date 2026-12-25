@@ -1,0 +1,31 @@
+name: JavaScript CI/CD
+
+on: push
+
+jobs:
+  tests:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Run tests
+        run: npm test
+
+      - name: Build
+        run: npm run build
+
+      - name: Run application
+        run: npm start
+
+      - name: Print GitHub user
+        run: 'echo "GitHub User: ${{ github.actor }}"'
