@@ -4,8 +4,9 @@
   "description": "",
   "main": "secret-message.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+    "start": "node secret-message.js",
+    "test": "node --test"
+  },,
   "keywords": [],
   "author": "",
   "license": "ISC",
