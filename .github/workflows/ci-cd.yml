@@ -1,11 +1,13 @@
 name: ci-cd
+
 on: push
+
 jobs:
   tests:
     runs-on: windows-latest
     steps:
       - name: Demo pipeline
         run: echo "Test the demo run"
-      - name: Github users account
-        run: echo "Github User: ${{ github.actor }}"
-  
+
+      - name: GitHub users account
+        run: echo "GitHub User: ${{ github.actor }}"
