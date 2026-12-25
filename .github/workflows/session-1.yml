@@ -1,0 +1,27 @@
+name: APP-Test
+
+on:
+  workflow_dispatch:
+    inputs:
+      deployment_target:
+        description: 'Choose a target environment'
+        required: true
+        type: choice
+        options:
+          - staging
+          - production
+
+env:
+  APP_NAME: 'Sample app'
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  sample_pipeline:
+    runs-on: windows-latest
+
+    steps:
+      - name: Test this file
+        run: echo "Test this file"
