@@ -1,1 +1,5 @@
-Hello.... Welcome to New COde...!
+function fetchUser()
+{
+  const a = 'I am new user..!';
+}
+fetchUser();
