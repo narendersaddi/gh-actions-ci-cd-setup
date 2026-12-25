@@ -10,4 +10,4 @@ jobs:
         run: echo "Test the demo run"
 
       - name: GitHub users account
-        run: echo "GitHub User: ${{ github.actor }}"
+        run: 'echo "GitHub User: ${{ github.actor }}"'
