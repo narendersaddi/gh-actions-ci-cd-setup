@@ -1,6 +1,8 @@
 # Expressions Demo
 name: expression demo
 on: push
+env:
+  APP_NAME: DEMO SAMPLE
 jobs:
   test-1:
     runs-on: ubuntu-latest
@@ -13,3 +15,15 @@ jobs:
       - name: run only on main
         if: ${{github.ref == 'refs/heads/main'}}
         run : echo "Main branch detected"
+
+# context
+  context: 
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - name: Show Github details
+        run: |
+          echo "Repository: ${{github.repository}}"
+          echo "Branch: ${{github.ref_name}}"
+          echo "Actor: ${{github.actor}}"
+          echo "APP: $APP_NAME"
+
