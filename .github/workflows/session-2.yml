@@ -44,7 +44,7 @@ jobs:
     steps:
       - name: Create a label
         id: meta
-        run: echo "lable = build-id${GITHUB_RUN_NUMBER}" >> "GITHUB_OUTPUT"
+        run: echo "label=build-id${GITHUB_RUN_NUMBER}" >> "$GITHUB_OUTPUT"
 
   test:
     needs: prepare
@@ -57,7 +57,7 @@ jobs:
         run: |
           echo "Runner Os: ${{ runner.os }}"
           echo "Lable: ${{ needs.prepare.outputs.label }}"
-          echo "node-version: ${{ matrix.node-version }}
+          echo "node-version: ${{ matrix.node-version }}"
         
 
 
