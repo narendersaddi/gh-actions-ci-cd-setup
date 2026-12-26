@@ -44,7 +44,7 @@ jobs:
     steps:
       - name: Create a label
         id: meta
-        run: echo "lable = build-${GITHUB_RUN_NUMBER" >> "GITHUB_OUTPUT"
+        run: echo "lable = build-id${GITHUB_RUN_NUMBER}" >> "GITHUB_OUTPUT"
 
   test:
     needs: prepare
