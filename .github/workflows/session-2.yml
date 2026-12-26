@@ -1,0 +1,12 @@
+# Expressions Demo
+name: expression demo
+on: push
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: show evnet name
+        run: |
+          echo "Event: ${{github.event_name}}"
+          echo "Branch: ${{github.ref_name}}"
+          echo "Actor: ${{github.actor}}"
