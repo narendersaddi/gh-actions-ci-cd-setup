@@ -57,7 +57,7 @@ jobs:
         run: |
           echo "Runner Os: ${{ runner.os }}"
           echo "Lable: ${{ needs.prepare.outputs.label }}"
-          echo "Javascript: ${{ matrix.node-version }}
+          echo "node-version: ${{ matrix.node-version }}
         
 
 
