@@ -38,7 +38,7 @@ jobs:
           
 # steps, needs, runner, matrix
   prepare:
-    runs-on: macos-13-large
+    runs-on: ubuntu-latest
     outputs:
       label: ${{ steps.meta.outputs.label}}
     steps:
@@ -46,7 +46,7 @@ jobs:
         id: meta
         run: echo "lable = build-${GITHUB_RUN_NUMBER" >> "GITHUB_OUTPUT"
 
-  tests:
+  test:
     needs: prepare
     runs-on: ubuntu-latest
     strategy:
