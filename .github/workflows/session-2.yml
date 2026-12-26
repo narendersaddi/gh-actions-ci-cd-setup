@@ -27,3 +27,14 @@ jobs:
           echo "Actor: ${{github.actor}}"
           echo "APP: $APP_NAME"
 
+      - name : Show variable values
+        env:
+          REGION_NAME: ${{ vars.DEPLOY_REGION }}
+        run: 'echo "Region: $REGION_NAME"'
+      - name: check secret safly
+        env:
+          SECRET_VALUE: ${{secrets.DEPLOY_SECRET_KEY}}
+        run: 'echo "SECTET: $ SECRET_VALUE "'
+          
+          
+
