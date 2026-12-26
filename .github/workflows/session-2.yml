@@ -36,5 +36,28 @@ jobs:
           SECRET_VALUE: ${{secrets.DEPLOY_SECRET_KEY}}
         run: 'echo "SECTET: $ SECRET_VALUE "'
           
-          
+# steps, needs, runner, matrix
+  prepare:
+    runs-on: macos-13-large
+    outputs:
+      label: ${{ steps.meta.outputs.label}}
+    steps:
+      - name: Create a label
+        id: meta
+        run: echo "lable = build-${GITHUB_RUN_NUMBER" >> "GITHUB_OUTPUT"
+
+  tests:
+    needs: prepare
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        javascript-version: ['1.2', '2.0', '3.2']
+    steps:
+      - name: Display context values
+        run: |
+          echo "Runner Os: ${{runner.os}}"
+          echo "Lable: ${{needs.prepare.outputs.label}}"
+          echo "Javascript: ${{ matrix.javascript-version}}
+        
+
 
