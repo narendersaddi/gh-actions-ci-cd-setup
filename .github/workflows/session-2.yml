@@ -11,5 +11,5 @@ jobs:
           echo "Branch: ${{github.ref_name}}"
           echo "Actor: ${{github.actor}}"
       - name: run only on main
-        if: ${{github.ref == 'ref/heads/main'}}
+        if: ${{github.ref == 'refs/heads/main'}}
         run : echo "Main branch detected"
