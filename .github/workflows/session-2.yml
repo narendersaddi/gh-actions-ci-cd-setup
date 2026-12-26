@@ -55,9 +55,9 @@ jobs:
     steps:
       - name: Display context values
         run: |
-          echo "Runner Os: ${{runner.os}}"
-          echo "Lable: ${{needs.prepare.outputs.label}}"
-          echo "Javascript: ${{ matrix.javascript-version}}
+          echo "Runner Os: ${{ runner.os }}"
+          echo "Lable: ${{ needs.prepare.outputs.label }}"
+          echo "Javascript: ${{ matrix.javascript-version }}
         
 
 
