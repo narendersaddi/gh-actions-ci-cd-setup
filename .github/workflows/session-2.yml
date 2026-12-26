@@ -51,13 +51,13 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        javascript-version: ['ES1', 'ES3', 'ES6']
+        node-version: ['22', '24']
     steps:
       - name: Display context values
         run: |
           echo "Runner Os: ${{ runner.os }}"
           echo "Lable: ${{ needs.prepare.outputs.label }}"
-          echo "Javascript: ${{ matrix.javascript-version }}
+          echo "Javascript: ${{ matrix.node-version }}
         
 
 
