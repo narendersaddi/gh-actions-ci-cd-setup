@@ -51,7 +51,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        javascript-version: ['1.2', '2.0', '3.2']
+        javascript-version: ['ES1', 'ES3', 'ES6']
     steps:
       - name: Display context values
         run: |
